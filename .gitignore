@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# dados e modelos ficam fora do repositório
+data/
+datasets/
+fotos/
+*.jpg
+*.jpeg
+*.png
+*.pth
+*.onnx
+*.pt
+*.npy

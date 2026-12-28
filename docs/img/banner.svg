@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Cara-Cracha: verificador de pessoas entre fotos">
+  <rect width="1200" height="300" rx="16" fill="#111111"/>
+  <rect x="64" y="84" width="8" height="132" rx="4" fill="#F26A1B"/>
+  <text x="104" y="156" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">Cara-Cracha</text>
+  <text x="106" y="204" font-family="Consolas,Menlo,monospace" font-size="24" fill="#B8B8B8">mesma pessoa entre fotos</text>
+  <g stroke="#F26A1B" stroke-width="3" fill="none" opacity="0.9">
+    <line x1="860" y1="110" x2="960" y2="70"/>
+    <line x1="860" y1="110" x2="960" y2="150"/>
+    <line x1="960" y1="150" x2="1080" y2="100"/>
+    <line x1="960" y1="150" x2="1080" y2="220"/>
+    <line x1="960" y1="70" x2="1080" y2="100"/>
+    <line x1="860" y1="200" x2="960" y2="220"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="860" cy="110" r="12"/>
+    <circle cx="960" cy="70" r="12"/>
+    <circle cx="960" cy="150" r="12"/>
+    <circle cx="1080" cy="100" r="12"/>
+    <circle cx="1080" cy="220" r="12"/>
+    <circle cx="860" cy="200" r="12"/>
+    <circle cx="960" cy="220" r="12"/>
+  </g>
+</svg>
